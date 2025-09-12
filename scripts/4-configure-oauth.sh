@@ -1,0 +1,16 @@
+#!/bin/bash
+
+echo "Please follow these steps to create your OAuth 2.0 credentials:"
+echo ""
+echo "1. Go to the Google Cloud Console: https://console.cloud.google.com/"
+echo "2. From the project drop-down, select your project."
+echo "3. In the left-hand navigation panel, go to APIs & Services > Credentials."
+echo "4. Click '+ Create Credentials' and select 'OAuth client ID'."
+echo "5. Select 'Desktop app' as the application type."
+echo "6. Give the client a name (e.g., 'gmail-prototype-cli')."
+echo "7. Click 'Create'."
+echo "8. A window will pop up with your client ID and client secret. Copy these values."
+echo "9. Click the download icon to download the client secret JSON file."
+echo "10. Save this file as 'client_secret.json' in the root of the project directory."
+echo ""
+echo "Once you have downloaded the 'client_secret.json' file and placed it in the project root, the setup will be complete."
