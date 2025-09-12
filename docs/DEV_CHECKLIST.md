@@ -17,8 +17,8 @@ Here is the development checklist for the DAL MVP, formatted as a markdown file 
 - [x] **CP.5** Authenticate **clasp** with your Google account (`clasp login`).
 - [x] **CP.6** Install the **Google Cloud Code extension** in VSCode.
 - [x] **CP.7** Authenticate the **Cloud Code extension** with your Google account.
-- [ ] **QT.3** (Optional) Configure a code formatter like **Prettier** to maintain consistent code style.
-- [ ] **QT.4** (Optional) Set up **ESLint** for static code analysis.
+- [x] **QT.3** (Optional) Configure a code formatter like **Prettier** to maintain consistent code style.
+- [x] **QT.4** (Optional) Set up **ESLint** for static code analysis.
 
 ### **Cloud Setup**
 - [x] **CP.1** Create a new **GCP Project** for the add-on.
