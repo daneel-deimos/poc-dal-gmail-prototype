@@ -8,26 +8,24 @@ Here is the development checklist for the DAL MVP, formatted as a markdown file 
 
 **Goal**: Establish the local and cloud infrastructure for the add-on.
 
+### **Local Environment & Tooling**
+- [x] **QT.1** Initialize the project with a `package.json` file (`npm init -y`).
+- [x] **QT.2** Set up `commitlint` and `husky` to enforce conventional commit messages.
+  - This can be automated by running a setup script.
+- [x] **CP.3** Use the node version set in the nvm file - latest LTS version.
+- [ ] **CP.4** Install clasp as a dev dependency instead of globally.
+- [ ] **CP.5** Authenticate **clasp** with your Google account (`clasp login`).
+- [x] **CP.6** Install the **Google Cloud Code extension** in VSCode.
+- [x] **CP.7** Authenticate the **Cloud Code extension** with your Google account.
+- [ ] **QT.3** (Optional) Configure a code formatter like **Prettier** to maintain consistent code style.
+- [ ] **QT.4** (Optional) Set up **ESLint** for static code analysis.
+
 ### **Cloud Setup**
 - [x] **CP.1** Create a new **GCP Project** for the add-on.
   - [x] Enable the Google Workspace API.
   - [x] Enable the Gmail API.
   - [x] Enable the Gemini API.
-- [ ] **CP.2** Configure OAuth consent screen and credentials.
-
-### **Local Environment**
-- [ ] **CP.3** Install Node.js and **npm** (`v18.0.0+`).
-- [ ] **CP.4** Install **clasp** globally (`npm install -g @google/clasp`).
-- [ ] **CP.5** Authenticate **clasp** with your Google account (`clasp login`).
-- [ ] **CP.6** Install the **Google Cloud Code extension** in VSCode.
-- [ ] **CP.7** Authenticate the **Cloud Code extension** with your Google account.
-
-### **Code Quality & Tooling**
-- [ ] **QT.1** Initialize the project with a `package.json` file (`npm init -y`).
-- [ ] **QT.2** Set up `commitlint` and `husky` to enforce conventional commit messages.
-  - This can be automated by running a setup script.
-- [ ] **QT.3** (Optional) Configure a code formatter like **Prettier** to maintain consistent code style.
-- [ ] **QT.4** (Optional) Set up **ESLint** for static code analysis.
+- [x] **CP.2** Configure OAuth consent screen and credentials.
 
 ---
 
