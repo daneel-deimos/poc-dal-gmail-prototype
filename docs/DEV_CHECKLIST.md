@@ -13,7 +13,7 @@ Here is the development checklist for the DAL MVP, formatted as a markdown file 
 - [x] **QT.2** Set up `commitlint` and `husky` to enforce conventional commit messages.
   - This can be automated by running a setup script.
 - [x] **CP.3** Use the node version set in the nvm file - latest LTS version.
-- [ ] **CP.4** Install clasp as a dev dependency instead of globally.
+- [x] **CP.4** Install clasp as a dev dependency instead of globally.
 - [ ] **CP.5** Authenticate **clasp** with your Google account (`clasp login`).
 - [x] **CP.6** Install the **Google Cloud Code extension** in VSCode.
 - [x] **CP.7** Authenticate the **Cloud Code extension** with your Google account.
