@@ -14,7 +14,7 @@ Here is the development checklist for the DAL MVP, formatted as a markdown file 
   - This can be automated by running a setup script.
 - [x] **CP.3** Use the node version set in the nvm file - latest LTS version.
 - [x] **CP.4** Install clasp as a dev dependency instead of globally.
-- [ ] **CP.5** Authenticate **clasp** with your Google account (`clasp login`).
+- [x] **CP.5** Authenticate **clasp** with your Google account (`clasp login`).
 - [x] **CP.6** Install the **Google Cloud Code extension** in VSCode.
 - [x] **CP.7** Authenticate the **Cloud Code extension** with your Google account.
 - [ ] **QT.3** (Optional) Configure a code formatter like **Prettier** to maintain consistent code style.
