@@ -9,10 +9,10 @@ Here is the development checklist for the DAL MVP, formatted as a markdown file 
 **Goal**: Establish the local and cloud infrastructure for the add-on.
 
 ### **Cloud Setup**
-- [ ] **CP.1** Create a new **GCP Project** for the add-on.
-  - [ ] Enable the Google Workspace API.
-  - [ ] Enable the Gmail API.
-  - [ ] Enable the Gemini API.
+- [x] **CP.1** Create a new **GCP Project** for the add-on.
+  - [x] Enable the Google Workspace API.
+  - [x] Enable the Gmail API.
+  - [x] Enable the Gemini API.
 - [ ] **CP.2** Configure OAuth consent screen and credentials.
 
 ### **Local Environment**
