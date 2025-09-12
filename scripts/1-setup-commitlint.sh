@@ -19,17 +19,15 @@ module.exports = {
 };
 EOF
 
-# 3. Enable husky
-echo "🐺 Enabling husky..."
-npx husky install
+# 3. Set up husky
+echo "🐺 Setting up husky..."
+npm pkg set scripts.prepare="husky"
 
-# 4. Add commit-msg hook to husky
-echo "🔗 Adding commit-msg hook..."
-npx husky add .husky/commit-msg 'npx --no -- commitlint --edit "$1"'
+# 4. Create commit-msg hook
+echo "🔗 Creating commit-msg hook..."
+echo 'npx --no -- commitlint --edit "$1"' > .husky/commit-msg
 
-# 5. Add prepare script to package.json
-# This uses `npm pkg` which is a clean way to manipulate package.json from the CLI
-echo "🔧 Adding 'prepare' script to package.json..."
-npm pkg set scripts.prepare="husky install"
+# 5. Run husky install to apply changes
+npx husky
 
 echo "✅ Setup complete! Commits will now be linted to enforce conventional commit messages."
