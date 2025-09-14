@@ -1,0 +1,10 @@
+**/*.js.map
+node_modules/**
+.DS_Store
+.eslintrc.js
+commitlint.config.js
+.prettierrc
+.prettierignore
+.nvmrc
+.gitignore
+.eslintignore
