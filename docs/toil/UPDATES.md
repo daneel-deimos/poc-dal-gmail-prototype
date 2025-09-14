@@ -1,0 +1,7 @@
+- please review the uncommited and new work done today and update the diary entry
+- please include details around features, improvements, refactors, changes, or changes made
+- please update the context file as needed
+- please keep the context file as concise as possible with the details captured in the diary entries
+- please update the README if any developer related changes need to be communicated
+- if the readme update is too long, create a developer document in the `docs` folder and link it to the readme
+- commit the documentation updates with a one line commitlint valid commit message
